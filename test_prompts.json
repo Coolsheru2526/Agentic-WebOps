@@ -1,0 +1,252 @@
+{
+  "DEPLOY_SERVICE": [
+    {
+      "prompt": "Create and deploy new service named payment-service. Expose port 8000. Add to Kubernetes deployment files.",
+      "expected_params": {
+        "task_type": "DEPLOY_SERVICE",
+        "service": "payment-service",
+        "port": 8000
+      }
+    },
+    {
+      "prompt": "Deploy a new microservice called user-auth-service on port 3000",
+      "expected_params": {
+        "task_type": "DEPLOY_SERVICE",
+        "service": "user-auth-service",
+        "port": 3000
+      }
+    },
+    {
+      "prompt": "I need to deploy a new service. Name it notification-service and it should listen on port 5000",
+      "expected_params": {
+        "task_type": "DEPLOY_SERVICE",
+        "service": "notification-service",
+        "port": 5000
+      }
+    },
+    {
+      "prompt": "Set up and deploy api-gateway service with port 8080",
+      "expected_params": {
+        "task_type": "DEPLOY_SERVICE",
+        "service": "api-gateway",
+        "port": 8080
+      }
+    },
+    {
+      "prompt": "Create a new deployment for analytics-service. Use port 9000",
+      "expected_params": {
+        "task_type": "DEPLOY_SERVICE",
+        "service": "analytics-service",
+        "port": 9000
+      }
+    }
+  ],
+  "UPDATE_ENV": [
+    {
+      "prompt": "Update USER_LIMIT to 500 in user-service deployment.",
+      "expected_params": {
+        "task_type": "UPDATE_ENV",
+        "service": "user-service",
+        "env_key": "USER_LIMIT",
+        "env_value": "500"
+      }
+    },
+    {
+      "prompt": "Change the DATABASE_URL environment variable to postgresql://prod-db:5432/mydb in payment-service",
+      "expected_params": {
+        "task_type": "UPDATE_ENV",
+        "service": "payment-service",
+        "env_key": "DATABASE_URL",
+        "env_value": "postgresql://prod-db:5432/mydb"
+      }
+    },
+    {
+      "prompt": "Set API_KEY to sk-1234567890abcdef in api-gateway service",
+      "expected_params": {
+        "task_type": "UPDATE_ENV",
+        "service": "api-gateway",
+        "env_key": "API_KEY",
+        "env_value": "sk-1234567890abcdef"
+      }
+    },
+    {
+      "prompt": "Update the LOG_LEVEL environment variable to DEBUG for notification-service",
+      "expected_params": {
+        "task_type": "UPDATE_ENV",
+        "service": "notification-service",
+        "env_key": "LOG_LEVEL",
+        "env_value": "DEBUG"
+      }
+    },
+    {
+      "prompt": "Modify REDIS_HOST to redis-cluster.internal:6379 in analytics-service deployment",
+      "expected_params": {
+        "task_type": "UPDATE_ENV",
+        "service": "analytics-service",
+        "env_key": "REDIS_HOST",
+        "env_value": "redis-cluster.internal:6379"
+      }
+    }
+  ],
+  "ROLLBACK_VERSION": [
+    {
+      "prompt": "Rollback ai-agent to version v0.9.",
+      "expected_params": {
+        "task_type": "ROLLBACK_VERSION",
+        "service": "ai-agent",
+        "version": "v0.9"
+      }
+    },
+    {
+      "prompt": "Revert payment-service back to version 1.2.3",
+      "expected_params": {
+        "task_type": "ROLLBACK_VERSION",
+        "service": "payment-service",
+        "version": "1.2.3"
+      }
+    },
+    {
+      "prompt": "Roll back user-service deployment to the previous version v2.1.0",
+      "expected_params": {
+        "task_type": "ROLLBACK_VERSION",
+        "service": "user-service",
+        "version": "v2.1.0"
+      }
+    },
+    {
+      "prompt": "I need to revert api-gateway to version 3.0.1",
+      "expected_params": {
+        "task_type": "ROLLBACK_VERSION",
+        "service": "api-gateway",
+        "version": "3.0.1"
+      }
+    },
+    {
+      "prompt": "Go back to version latest-stable for notification-service",
+      "expected_params": {
+        "task_type": "ROLLBACK_VERSION",
+        "service": "notification-service",
+        "version": "latest-stable"
+      }
+    }
+  ],
+  "RUN_PIPELINE": [
+    {
+      "prompt": "Run the CI/CD pipeline for the main branch",
+      "expected_params": {
+        "task_type": "RUN_PIPELINE"
+      }
+    },
+    {
+      "prompt": "Trigger the build pipeline",
+      "expected_params": {
+        "task_type": "RUN_PIPELINE"
+      }
+    },
+    {
+      "prompt": "Execute the deployment pipeline",
+      "expected_params": {
+        "task_type": "RUN_PIPELINE"
+      }
+    },
+    {
+      "prompt": "Start the test and build workflow",
+      "expected_params": {
+        "task_type": "RUN_PIPELINE"
+      }
+    },
+    {
+      "prompt": "Run pipeline for staging environment",
+      "expected_params": {
+        "task_type": "RUN_PIPELINE"
+      }
+    }
+  ],
+  "CHECK_LOGS": [
+    {
+      "prompt": "Check logs for last run",
+      "expected_params": {
+        "task_type": "CHECK_LOGS"
+      }
+    },
+    {
+      "prompt": "Show me the logs from the most recent pipeline execution",
+      "expected_params": {
+        "task_type": "CHECK_LOGS"
+      }
+    },
+    {
+      "prompt": "What errors are in the latest deployment logs?",
+      "expected_params": {
+        "task_type": "CHECK_LOGS"
+      }
+    },
+    {
+      "prompt": "Display the build logs from the last workflow run",
+      "expected_params": {
+        "task_type": "CHECK_LOGS"
+      }
+    },
+    {
+      "prompt": "Check the logs for any failures in the payment-service deployment",
+      "expected_params": {
+        "task_type": "CHECK_LOGS"
+      }
+    }
+  ],
+  "FIX_PIPELINE": [
+    {
+      "prompt": "Fix the pipeline",
+      "expected_params": {
+        "task_type": "FIX_PIPELINE"
+      }
+    },
+    {
+      "prompt": "The CI pipeline is failing. Please fix it",
+      "expected_params": {
+        "task_type": "FIX_PIPELINE"
+      }
+    },
+    {
+      "prompt": "There's an error in the deployment workflow. Can you fix it?",
+      "expected_params": {
+        "task_type": "FIX_PIPELINE"
+      }
+    },
+    {
+      "prompt": "The build is broken. Fix the pipeline configuration",
+      "expected_params": {
+        "task_type": "FIX_PIPELINE"
+      }
+    },
+    {
+      "prompt": "Pipeline has errors. Generate a fix and create a pull request",
+      "expected_params": {
+        "task_type": "FIX_PIPELINE"
+      }
+    }
+  ],
+  "COMPLEX_SCENARIOS": [
+    {
+      "prompt": "Deploy payment-service on port 8000, then update its DATABASE_URL to postgresql://prod:5432/payments",
+      "description": "Multi-step operation"
+    },
+    {
+      "prompt": "Create user-auth-service with port 3000, set API_SECRET to secret123, and deploy it",
+      "description": "Deploy with initial env vars"
+    },
+    {
+      "prompt": "Rollback notification-service to v1.5.0 and update its SMTP_HOST to smtp.production.com",
+      "description": "Rollback and update env"
+    },
+    {
+      "prompt": "Check the logs, and if there are errors, fix the pipeline",
+      "description": "Conditional fix based on logs"
+    },
+    {
+      "prompt": "Deploy analytics-service on port 9000, set LOG_LEVEL to INFO, and run the pipeline",
+      "description": "Full deployment workflow"
+    }
+  ]
+}
+

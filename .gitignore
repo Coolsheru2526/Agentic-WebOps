@@ -1,0 +1,5 @@
+myenv
+webops_orchestrator/__pycache__
+webops_agents/__pycache__
+webops-frontend/node_modules
+.env

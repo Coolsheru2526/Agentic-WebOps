@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "lucide-react": "^0.556.0",
+    "next-auth": "^4.24.13"
+  }
+}
