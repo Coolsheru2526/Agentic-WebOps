@@ -176,10 +176,84 @@ cd webops-ai
 
 ## **2. Backend Setup**
 
+---
+
+
+## 🚀 WebOps Agent Backend — Setup Guide
+
+This document helps you quickly set up and run the backend system using **uv**, a modern faster replacement for pip + venv.
+
+---
+
+## 🔧 1. Install `uv`
+
+`uv` is a fast Python package manager and virtual environment tool.
+
+### **Windows / macOS / Linux (via pip)**
+
+```sh
+pip install uv
 ```
-cd webops_orchestrator
-pip install -r requirements.txt
+
+### **Upgrade to the latest**
+
+```sh
+pip install --upgrade uv
 ```
+
+---
+
+## 🧱 2. Create a Virtual Environment
+
+
+Create a `.venv` folder using uv:
+
+```sh
+uv venv .venv
+```
+
+---
+
+## ▶️ 3. Activate the Virtual Environment
+
+### **Windows CMD**
+
+```sh
+.venv\Scripts\activate
+```
+
+### **Windows PowerShell**
+
+```sh
+.venv\Scripts\Activate.ps1
+```
+
+### **macOS / Linux**
+
+```sh
+source .venv/bin/activate
+```
+
+---
+
+## 📦 4. Install Dependencies
+
+Install all required packages from `requirements.txt`:
+
+```sh
+uv pip install -r requirements.txt
+```
+
+---
+
+## Run the FastAPI Backend
+
+
+```sh
+uvicorn webops_orchestrator.main:app --reload
+```
+
+---
 
 Create `.env`:
 
