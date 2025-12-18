@@ -1,0 +1,26 @@
+# FastAPI and web server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# LangGraph and LangChain
+langgraph==0.0.20
+langchain-groq==0.1.0
+langchain-core==0.1.10
+langchain==0.1.0
+
+# Git operations
+GitPython==3.1.40
+
+# YAML processing
+PyYAML==6.0.1
+
+# Environment variables
+python-dotenv==1.0.0
+
+# HTTP requests
+requests==2.31.0
+
+typing-extensions==4.8.0
+
