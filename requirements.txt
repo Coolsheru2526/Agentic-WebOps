@@ -5,10 +5,10 @@ pydantic==2.5.0
 python-multipart==0.0.6
 
 # LangGraph and LangChain
-langgraph==0.0.20
-langchain-groq==0.1.0
-langchain-core==0.1.10
-langchain==0.1.0
+langgraph
+langchain-groq
+langchain-core
+langchain
 
 # Git operations
 GitPython==3.1.40
